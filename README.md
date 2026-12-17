@@ -22,7 +22,7 @@ focal Tversky does exactly what the paper predicts — it raises recall
 (0.910 → 0.933), catching more lesion tissue at the cost of precision.
 For a screening aid, that trade-off can be the right one.
 
-![Sample predictions](assets/predictions.png)
+Sample predictions are in the Kaggle notebook output linked below.
 
 ## Setup
 
@@ -57,7 +57,6 @@ src/          clean Python modules
   train.py      trains all three experiments, saves results
 notebooks/    the same experiment as a Kaggle notebook
 results/      results.json with val/test metrics
-assets/       sample predictions figure
 ```
 
 ## Related work by the author
